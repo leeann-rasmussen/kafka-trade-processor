@@ -4,7 +4,7 @@ public class TradeEvent {
 
     private String tradeId;
     private String symbol;
-    private double qty;
+    private double quantity;
     private double price;
     private String eventType;
 
@@ -23,12 +23,12 @@ public class TradeEvent {
         this.symbol = symbol;
     }
 
-    public double getQty() {
-        return qty;
+    public double getQuantity() {
+        return quantity;
     }
 
-    public void setQty(double qty) {
-        this.qty = qty;
+    public void setQuantity(double quantity) {
+        this.quantity = quantity;
     }
 
     public double getPrice() {

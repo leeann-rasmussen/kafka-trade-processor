@@ -1,6 +1,7 @@
 package org.example.kafkatradeprocessor.consumer;
 
 import org.apache.kafka.clients.consumer.ConsumerRecord;
+import org.example.kafkatradeprocessor.exception.RetryableException;
 import org.example.kafkatradeprocessor.model.TradeEvent;
 import org.example.kafkatradeprocessor.service.TradeEventService;
 import org.slf4j.Logger;
