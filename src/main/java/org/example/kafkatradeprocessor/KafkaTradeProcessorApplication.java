@@ -5,8 +5,8 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class KafkaDemoApplication {
+public class KafkaTradeProcessorApplication {
     public static void main(String[] args) {
-      SpringApplication.run(KafkaDemoApplication.class);
+      SpringApplication.run(KafkaTradeProcessorApplication.class);
     }
 }
